@@ -1,0 +1,161 @@
+# ============================================================
+# .gitignore untuk GRAB EXPANSION ANALYSIS
+# © 2026 Burhanudin Badiuzaman
+# ============================================================
+# Tujuan: Melindungi privasi data mentah, notebook, dan file crucial
+# Hanya file yang aman untuk publik yang akan terupload ke GitHub
+# ============================================================
+
+# ------------------------------------------------------------
+# 1. DATA MENTAH (WAJIB DIHAPUS - JANGAN PERNAH DIUPLOAD)
+# ------------------------------------------------------------
+# Data BPS dan data real lainnya
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.xls
+data/raw/*.xlsm
+data/raw/*.json
+data/raw/*.xml
+data/raw/*.zip
+data/raw/*.sqlite
+data/raw/*.db
+
+# Data processed (hasil olahan) - opsional, tidak perlu publik
+data/processed/*.csv
+data/processed/*.xlsx
+
+# Output data (hasil analisis)
+output/*.csv
+output/*.xlsx
+output/*.json
+
+# ------------------------------------------------------------
+# 2. JUPYTER NOTEBOOK (*.ipynb) - WAJIB DIHAPUS
+# ------------------------------------------------------------
+# Semua file notebook Jupyter (pastikan tidak terupload!)
+*.ipynb
+.ipynb_checkpoints/
+*.ipynb.json
+*.py.ipynb
+
+# ------------------------------------------------------------
+# 3. VIRTUAL ENVIRONMENT (BESAR & TIDAK PERLU)
+# ------------------------------------------------------------
+venv/
+venv_*/
+env/
+.env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ------------------------------------------------------------
+# 4. FILE PYTHON BYTECODE & CACHE
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ------------------------------------------------------------
+# 5. FILE KONFIGURASI LOKAL & IDE
+# ------------------------------------------------------------
+# Streamlit secrets (JANGAN PERNAH UPLOAD! Berisi API key, password)
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+# Jupyter config
+.jupyter/
+
+# Spyder
+.spyproject/
+
+# ------------------------------------------------------------
+# 6. FILE SENSITIF LAINNYA
+# ------------------------------------------------------------
+# File log
+*.log
+*.tmp
+*.temp
+
+# File backup
+*.bak
+*.backup
+*.old
+*.orig
+
+# File database (jika ada)
+*.db
+*.sqlite
+*.sqlite3
+
+# File environment variables (API keys, password)
+.env
+.env.*
+!.env.example
+
+# File kredensial
+credentials.json
+*.pem
+*.key
+*.crt
+
+# ------------------------------------------------------------
+# 7. FILE SISTEM OPERASI
+# ------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+*.swp
+*.swo
+*~
+
+# ------------------------------------------------------------
+# 8. FILE YANG BOLEH DIUPLOAD (PENJELASAN)
+# ------------------------------------------------------------
+# File yang akan terupload ke GitHub:
+# ✅ *.py (script Python)
+# ✅ *.pyi (Python interface)
+# ✅ requirements.txt
+# ✅ README.md
+# ✅ LICENSE
+# ✅ .gitignore (file ini sendiri)
+# ✅ app.py, run_analysis.py
+# ✅ pages/*.py
+# ✅ scripts/*.py
+# ✅ data/raw/.gitkeep (hanya file kosong, agar folder tetap ada)
+# ✅ output/.gitkeep
+
+# Catatan PENTING:
+# - File CSV di data/raw/ TIDAK AKAN TERUPLOAD
+# - File Jupyter Notebook TIDAK AKAN TERUPLOAD
+# - Data hasil olahan di output/ TIDAK AKAN TERUPLOAD
+# - streamlit/secrets.toml (berisi password) TIDAK AKAN TERUPLOAD
